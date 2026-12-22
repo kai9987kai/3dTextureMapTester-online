@@ -1,0 +1,4 @@
+PASS Static viewport stable across captures
+PASS Left drag changes the rendered view
+PASS pan changes the rendered view
+PASS zoom changes the rendered view

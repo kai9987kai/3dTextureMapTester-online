@@ -1,0 +1,76 @@
+Chromium 133.0.6943.0
+PASS offline initial scene with four active maps
+PASS ten channels and six material presets
+PASS unique DOM ids
+PASS viewport PNG with rendered content
+PASS Cube preview
+PASS Cylinder preview
+PASS Torus preview
+PASS Plane preview
+PASS Cone preview
+PASS Knot preview
+PASS Sphere preview
+PASS wireframe
+PASS undo
+PASS redo
+PASS showGrid control
+PASS showAxes control
+PASS autoRotate control
+PASS focus mode hides sidebars
+PASS Esc restores controls
+PASS cool environment
+PASS dark environment
+PASS warm environment
+PASS studio environment
+PASS linked repeats preserve ratio
+PASS custom lighting, checker and background survive reload
+PASS saved shader, colour and UV transform
+PASS reset returns to Kiln Clay
+PASS preset 1
+PASS preset 2
+PASS preset 3
+PASS preset 4
+PASS preset 5
+PASS split comparison moves with arrow keys
+PASS comparison changes exported pixels
+PASS preview mode UV checker
+PASS preview mode Clay
+PASS preview mode Surface normals
+PASS preview mode Base colour
+PASS preview mode Shaded
+PASS slot visibility toggle
+PASS remove individual map
+PASS derived normal map assigned in viewer
+PASS all maps clear
+PASS batch detection of all 10 map types and DirectX normals
+PASS ORM packing preserves input dimensions
+PASS ORM unpacking
+PASS ORM byte-level RGB round trip
+PASS specular switches to Phong
+PASS cancelling file dialog preserves scene
+PASS translated OBJ and missing UV warning
+PASS UV repair
+PASS failed import keeps the previous mesh
+PASS project ZIP contains five PNGs and original OBJ
+PASS project ZIP reload restores mesh, channels and projection
+PASS malformed ZIP leaves workspace intact
+PASS sized RGBA PNG export
+PASS GLB export embeds PBR images
+PASS exported GLB loads with baked UVs
+PASS 1440 × 900 layout fits viewport
+PASS 1024 × 768 layout fits viewport
+PASS 768 × 1024 layout fits viewport
+PASS 390 × 844 layout fits viewport
+PASS 320 × 640 layout fits viewport
+PASS 844 × 390 layout fits viewport
+PASS material mobile tab
+PASS scene mobile tab
+PASS maps mobile tab
+PASS preview mobile tab
+PASS v2 preferences migrate without a background reset
+PASS drop OBJ directly onto viewport
+PASS no external web requests
+PASS no page or console errors []
+PASS WebGL and local storage unavailable
+PASS 2D inspector works without WebGL
+74 acceptance checks passed

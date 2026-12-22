@@ -1,0 +1,21 @@
+{
+  "name": "texture-map-tester-pro",
+  "version": "3.0.0",
+  "description": "An offline 3D material workbench",
+  "scripts": {
+    "test": "node --test tests/models.cjs && python3 tests/inspector.py && python3 tests/portable.py && node tests/validate.cjs && python3 tests/acceptance.py && python3 tests/orbit.py",
+    "build": "node build.cjs",
+    "format": "prettier --write src/*.js src/*.css build.cjs tests/*.cjs"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "esbuild": "^0.25.5",
+    "fflate": "^0.8.2",
+    "lucide-static": "^0.511.0",
+    "three": "^0.162.0"
+  },
+  "devDependencies": {
+    "gltf-validator": "2.0.0-dev.3.10",
+    "prettier": "3.5.3"
+  }
+}

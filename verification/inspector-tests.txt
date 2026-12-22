@@ -1,0 +1,2 @@
+PASS  Original and normal PNGs, full-resolution apply, 56 wrapped-gradient probes
+PASS  RGBA extraction, 3×3 tiles, guides, alpha inversion, 320px layout and Escape

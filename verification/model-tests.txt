@@ -1,0 +1,27 @@
+✔ OBJ negative indices, quad and inline comment (15.359391ms)
+✔ OBJ without UVs (1.320532ms)
+✔ OBJ partial UVs (1.04064ms)
+✔ OBJ multiple groups and stray line (1.173857ms)
+✔ GLB indexed mesh, nested transforms and ignored image (4.974778ms)
+✔ GLB without UVs (1.491644ms)
+✔ GLB shared geometry in two transformed nodes (2.727602ms)
+✔ Reject OBJ without faces (0.371126ms)
+✔ Reject OBJ entirely degenerate (0.456302ms)
+✔ Reject OBJ bad position index (0.392788ms)
+✔ Reject OBJ bad UV index (0.212353ms)
+✔ Reject GLB truncated header (0.123161ms)
+✔ Reject GLB external buffer (0.130021ms)
+✔ Reject GLB cyclic graph (0.268145ms)
+✔ Reject GLB oversized accessor (0.19047ms)
+✔ Reject GLB negative byte offset (0.109111ms)
+✔ Reject GLB out-of-range index (0.694982ms)
+✔ Reject GLB invalid UV data (0.57058ms)
+✔ Reject GLB compressed primitive (0.154226ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 213.967529

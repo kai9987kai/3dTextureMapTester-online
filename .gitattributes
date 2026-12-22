@@ -1,0 +1,8 @@
+* text=auto eol=lf
+baseline/TextureMapTesterPro-v2.txt -text
+*.zip binary
+*.png binary
+*.glb binary
+TextureMapTesterPro.html linguist-generated=true
+main.html linguist-generated=true
+index.html linguist-generated=true
